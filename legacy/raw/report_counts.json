@@ -1,0 +1,10 @@
+{
+ "inventory_rows": 58,
+ "media_rows": 392,
+ "video_rows": 60,
+ "statuses": {
+  "200": 43,
+  "404": 12,
+  "not fetched": 3
+ }
+}

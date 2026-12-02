@@ -1,0 +1,904 @@
+{
+ "sitemap_urls": {
+  "https://missindianz.co.nz/entries-now-open/": {
+   "lastmod": "2023-04-12T11:42:54+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/event-management-professionals/": {
+   "lastmod": "2023-06-26T11:20:43+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/hemant-parikh-master-of-ceremony/": {
+   "lastmod": "2023-07-18T11:49:15+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/swapna-creative-director-and-co-producer/": {
+   "lastmod": "2023-07-18T11:55:58+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/dharmesh-parikh-event-producer/": {
+   "lastmod": "2023-07-18T12:06:06+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/sponsor/": {
+   "lastmod": "2023-08-21T08:44:19+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/to-volunteer/": {
+   "lastmod": "2023-08-21T08:44:30+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/mahima-shukla-chopra/": {
+   "lastmod": "2024-09-03T12:11:09+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/duane-evans/": {
+   "lastmod": "2024-09-04T10:32:21+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/nirang-desai/": {
+   "lastmod": "2024-09-04T10:36:13+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/maria-siayngco/": {
+   "lastmod": "2024-09-05T10:33:41+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/parita-pathak-bose/": {
+   "lastmod": "2024-09-05T10:35:55+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/20-inspiring-women-to-take-the-stage-at-miss-indianz-2025/": {
+   "lastmod": "2025-08-23T14:03:42+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/partnering-with-desi-threads-to-celebrate-style-heritage-individuality/": {
+   "lastmod": "2025-09-12T10:27:32+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/agreement/": {
+   "lastmod": "2025-09-23T10:57:09+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/miss-indianz-outstanding-kiwi-indian-role-model-award/": {
+   "lastmod": "2025-09-25T00:22:50+00:00",
+   "sitemap": "post-sitemap.xml"
+  },
+  "https://missindianz.co.nz/": {
+   "lastmod": "2026-08-19T00:38:16+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/fashion-forward-foudation/": {
+   "lastmod": "2024-09-27T02:33:03+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/previous-events/": {
+   "lastmod": "2024-12-02T08:38:22+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/about-us/": {
+   "lastmod": "2025-07-01T06:03:33+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/contact/": {
+   "lastmod": "2025-07-04T22:32:31+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/miss-india-south-pacific-fiji-2026-apply-now/": {
+   "lastmod": "2026-03-29T08:07:38+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/miss-india-south-pacific-australia/": {
+   "lastmod": "2026-04-06T08:28:57+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/miss-india-south-pacific-fiji/": {
+   "lastmod": "2026-04-30T06:17:19+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/registrations/": {
+   "lastmod": "2026-08-19T01:01:47+00:00",
+   "sitemap": "page-sitemap.xml"
+  },
+  "https://missindianz.co.nz/category/2025/": {
+   "lastmod": "2025-09-25T00:22:50+00:00",
+   "sitemap": "category-sitemap.xml"
+  },
+  "https://missindianz.co.nz/category/about-us/": {
+   "lastmod": "2023-07-18T12:06:06+00:00",
+   "sitemap": "category-sitemap.xml"
+  },
+  "https://missindianz.co.nz/category/front-page/": {
+   "lastmod": "2023-08-21T08:44:30+00:00",
+   "sitemap": "category-sitemap.xml"
+  },
+  "https://missindianz.co.nz/category/miss-indianz-2023-judges/": {
+   "lastmod": "2024-09-05T10:35:55+00:00",
+   "sitemap": "category-sitemap.xml"
+  },
+  "https://missindianz.co.nz/category/judges-for-miss-indianz-2024/": {
+   "lastmod": "2024-09-05T10:35:55+00:00",
+   "sitemap": "category-sitemap.xml"
+  },
+  "https://missindianz.co.nz/category/uncategorized/": {
+   "lastmod": "2025-09-23T10:57:09+00:00",
+   "sitemap": "category-sitemap.xml"
+  },
+  "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/": {
+   "lastmod": "2026-03-08T10:29:41+00:00",
+   "sitemap": "author-sitemap.xml"
+  }
+ },
+ "rest": {
+  "pages": {
+   "status": 200,
+   "count": 9
+  },
+  "posts": {
+   "status": 200,
+   "count": 16
+  },
+  "media": {
+   "status": 200,
+   "count": 383
+  },
+  "categories": {
+   "status": 200,
+   "count": 9
+  },
+  "tags": {
+   "status": 200,
+   "count": 0
+  }
+ },
+ "html_index": {
+  "https://missindianz.co.nz/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "_home.html"
+  },
+  "https://missindianz.co.nz/entries-now-open/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/entries-now-open/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "entries-now-open.html"
+  },
+  "https://missindianz.co.nz/event-management-professionals/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/event-management-professionals/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "event-management-professionals.html"
+  },
+  "https://missindianz.co.nz/hemant-parikh-master-of-ceremony/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/hemant-parikh-master-of-ceremony/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "hemant-parikh-master-of-ceremony.html"
+  },
+  "https://missindianz.co.nz/swapna-creative-director-and-co-producer/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/swapna-creative-director-and-co-producer/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "swapna-creative-director-and-co-producer.html"
+  },
+  "https://missindianz.co.nz/dharmesh-parikh-event-producer/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/dharmesh-parikh-event-producer/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "dharmesh-parikh-event-producer.html"
+  },
+  "https://missindianz.co.nz/sponsor/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/sponsor/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "sponsor.html"
+  },
+  "https://missindianz.co.nz/to-volunteer/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/to-volunteer/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "to-volunteer.html"
+  },
+  "https://missindianz.co.nz/mahima-shukla-chopra/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/mahima-shukla-chopra/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "mahima-shukla-chopra.html"
+  },
+  "https://missindianz.co.nz/duane-evans/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/duane-evans/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "duane-evans.html"
+  },
+  "https://missindianz.co.nz/nirang-desai/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/nirang-desai/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "nirang-desai.html"
+  },
+  "https://missindianz.co.nz/maria-siayngco/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/maria-siayngco/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "maria-siayngco.html"
+  },
+  "https://missindianz.co.nz/parita-pathak-bose/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/parita-pathak-bose/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "parita-pathak-bose.html"
+  },
+  "https://missindianz.co.nz/20-inspiring-women-to-take-the-stage-at-miss-indianz-2025/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/20-inspiring-women-to-take-the-stage-at-miss-indianz-2025/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "20-inspiring-women-to-take-the-stage-at-miss-indianz-2025.html"
+  },
+  "https://missindianz.co.nz/partnering-with-desi-threads-to-celebrate-style-heritage-individuality/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/partnering-with-desi-threads-to-celebrate-style-heritage-individuality/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "partnering-with-desi-threads-to-celebrate-style-heritage-individuality.html"
+  },
+  "https://missindianz.co.nz/agreement/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/agreement/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "agreement.html"
+  },
+  "https://missindianz.co.nz/miss-indianz-outstanding-kiwi-indian-role-model-award/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/miss-indianz-outstanding-kiwi-indian-role-model-award/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "miss-indianz-outstanding-kiwi-indian-role-model-award.html"
+  },
+  "https://missindianz.co.nz/fashion-forward-foudation/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/fashion-forward-foudation/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "fashion-forward-foudation.html"
+  },
+  "https://missindianz.co.nz/previous-events/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/previous-events/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "previous-events.html"
+  },
+  "https://missindianz.co.nz/about-us/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/about-us/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "about-us.html"
+  },
+  "https://missindianz.co.nz/contact/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/contact/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "contact.html"
+  },
+  "https://missindianz.co.nz/miss-india-south-pacific-fiji-2026-apply-now/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/miss-india-south-pacific-fiji-2026-apply-now/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "miss-india-south-pacific-fiji-2026-apply-now.html"
+  },
+  "https://missindianz.co.nz/miss-india-south-pacific-australia/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/miss-india-south-pacific-australia/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "miss-india-south-pacific-australia.html"
+  },
+  "https://missindianz.co.nz/miss-india-south-pacific-fiji/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/miss-india-south-pacific-fiji/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "miss-india-south-pacific-fiji.html"
+  },
+  "https://missindianz.co.nz/registrations/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/registrations/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "registrations.html"
+  },
+  "https://missindianz.co.nz/category/2025/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/category/2025/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "category__2025.html"
+  },
+  "https://missindianz.co.nz/category/about-us/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/category/about-us/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "category__about-us.html"
+  },
+  "https://missindianz.co.nz/category/front-page/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/category/front-page/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "category__front-page.html"
+  },
+  "https://missindianz.co.nz/category/miss-indianz-2023-judges/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/category/miss-indianz-2023-judges/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "category__miss-indianz-2023-judges.html"
+  },
+  "https://missindianz.co.nz/category/judges-for-miss-indianz-2024/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/category/judges-for-miss-indianz-2024/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "category__judges-for-miss-indianz-2024.html"
+  },
+  "https://missindianz.co.nz/category/uncategorized/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/category/uncategorized/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "category__uncategorized.html"
+  },
+  "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "author__rhythmhouse-nzgmail-com.html"
+  },
+  "https://missindianz.co.nz/sanshi-baweja/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/sanshi-baweja/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "sanshi-baweja.html"
+  },
+  "https://missindianz.co.nz/gayathri-jayapal/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/gayathri-jayapal/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "gayathri-jayapal.html"
+  },
+  "https://missindianz.co.nz/pooja-patel-2/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/pooja-patel-2/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "pooja-patel-2.html"
+  },
+  "https://missindianz.co.nz/anika-mulye/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/anika-mulye/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "anika-mulye.html"
+  },
+  "https://missindianz.co.nz/nidhi-sharma/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/nidhi-sharma/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "nidhi-sharma.html"
+  },
+  "https://missindianz.co.nz/ann-maria-alex/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/ann-maria-alex/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "ann-maria-alex.html"
+  },
+  "https://missindianz.co.nz/riya-francis/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/riya-francis/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "riya-francis.html"
+  },
+  "https://missindianz.co.nz/ann-mary-roni/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/ann-mary-roni/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "ann-mary-roni.html"
+  },
+  "https://missindianz.co.nz/chinnumol-jose/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Chinnumol-Jose.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:30 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/nishithini-veeranah/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/nishithini-veeranah/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "nishithini-veeranah.html"
+  },
+  "https://missindianz.co.nz/manvika-seth/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/manvika-seth/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "manvika-seth.html"
+  },
+  "https://missindianz.co.nz/shereen-bakshi/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Shereen-Bakshi.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:27 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/shaina-kiran/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Shaina-Kiran-scaled.jpg",
+   "redirected": true,
+   "last_modified": "Wed, 12 Jun 2024 07:05:43 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/kanika-dua/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Kanika-Dua.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:26 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/sonia-ramani/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Sonia-Ramani.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:25 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/khushi-kapoor/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Khushi-Kapoor.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:25 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/komal-sarpal/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Komal-Sarpal.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:24 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/noor-diwan/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Noor-Diwan.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:24 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/maanvi-sami/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Maanvi-Sami.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:23 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/sargam-polra/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/wp-content/uploads/2023/08/Sargam-Polra.jpg",
+   "redirected": true,
+   "last_modified": "Tue, 22 Aug 2023 12:21:23 GMT",
+   "content_type": "image/jpeg"
+  },
+  "https://missindianz.co.nz/vaishnavi-govindraj/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/vaishnavi-govindraj/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "vaishnavi-govindraj.html"
+  },
+  "https://missindianz.co.nz/sia-kher/": {
+   "status": 404,
+   "final_url": "https://missindianz.co.nz/sia-kher/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "sia-kher.html"
+  },
+  "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/page/2/": {
+   "status": 200,
+   "final_url": "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/page/2/",
+   "redirected": false,
+   "last_modified": "",
+   "content_type": "text/html; charset=UTF-8",
+   "file": "author__rhythmhouse-nzgmail-com__page__2.html"
+  }
+ },
+ "discovered_from": {
+  "https://missindianz.co.nz/about-us/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/registrations/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/contact/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/fashion-forward-foudation/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/previous-events/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/entries-now-open/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/sponsor/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/to-volunteer/": "https://missindianz.co.nz/",
+  "https://missindianz.co.nz/dharmesh-parikh-event-producer/": "https://missindianz.co.nz/hemant-parikh-master-of-ceremony/",
+  "https://missindianz.co.nz/swapna-creative-director-and-co-producer/": "https://missindianz.co.nz/hemant-parikh-master-of-ceremony/",
+  "https://missindianz.co.nz/partnering-with-desi-threads-to-celebrate-style-heritage-individuality/": "https://missindianz.co.nz/dharmesh-parikh-event-producer/",
+  "https://missindianz.co.nz/20-inspiring-women-to-take-the-stage-at-miss-indianz-2025/": "https://missindianz.co.nz/dharmesh-parikh-event-producer/",
+  "https://missindianz.co.nz/duane-evans/": "https://missindianz.co.nz/mahima-shukla-chopra/",
+  "https://missindianz.co.nz/nirang-desai/": "https://missindianz.co.nz/mahima-shukla-chopra/",
+  "https://missindianz.co.nz/maria-siayngco/": "https://missindianz.co.nz/mahima-shukla-chopra/",
+  "https://missindianz.co.nz/parita-pathak-bose/": "https://missindianz.co.nz/mahima-shukla-chopra/",
+  "https://missindianz.co.nz/sanshi-baweja/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/gayathri-jayapal/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/pooja-patel-2/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/anika-mulye/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/nidhi-sharma/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/ann-maria-alex/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/riya-francis/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/ann-mary-roni/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/chinnumol-jose/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/nishithini-veeranah/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/manvika-seth/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/shereen-bakshi/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/shaina-kiran/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/kanika-dua/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/sonia-ramani/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/khushi-kapoor/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/komal-sarpal/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/noor-diwan/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/maanvi-sami/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/sargam-polra/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/vaishnavi-govindraj/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/sia-kher/": "https://missindianz.co.nz/previous-events/",
+  "https://missindianz.co.nz/category/uncategorized/": "https://missindianz.co.nz/category/2025/",
+  "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/": "https://missindianz.co.nz/category/2025/",
+  "https://missindianz.co.nz/category/judges-for-miss-indianz-2024/": "https://missindianz.co.nz/category/miss-indianz-2023-judges/",
+  "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/page/2/": "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/"
+ },
+ "log": [
+  {
+   "url": "https://missindianz.co.nz/sitemap_index.xml",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/post-sitemap.xml",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/page-sitemap.xml",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category-sitemap.xml",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/author-sitemap.xml",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/pages",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/posts",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/media",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/media",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/media",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/media",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/categories",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/wp-json/wp/v2/tags",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/entries-now-open/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/event-management-professionals/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/hemant-parikh-master-of-ceremony/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/swapna-creative-director-and-co-producer/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/dharmesh-parikh-event-producer/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/sponsor/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/to-volunteer/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/mahima-shukla-chopra/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/duane-evans/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/nirang-desai/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/maria-siayngco/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/parita-pathak-bose/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/20-inspiring-women-to-take-the-stage-at-miss-indianz-2025/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/partnering-with-desi-threads-to-celebrate-style-heritage-individuality/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/agreement/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/miss-indianz-outstanding-kiwi-indian-role-model-award/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/fashion-forward-foudation/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/previous-events/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/about-us/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/contact/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/miss-india-south-pacific-fiji-2026-apply-now/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/miss-india-south-pacific-australia/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/miss-india-south-pacific-fiji/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/registrations/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category/2025/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category/about-us/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category/front-page/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category/miss-indianz-2023-judges/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category/judges-for-miss-indianz-2024/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/category/uncategorized/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/sanshi-baweja/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/gayathri-jayapal/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/pooja-patel-2/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/anika-mulye/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/nidhi-sharma/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/ann-maria-alex/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/riya-francis/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/ann-mary-roni/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/chinnumol-jose/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/nishithini-veeranah/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/manvika-seth/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/shereen-bakshi/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/shaina-kiran/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/kanika-dua/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/sonia-ramani/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/khushi-kapoor/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/komal-sarpal/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/noor-diwan/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/maanvi-sami/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/sargam-polra/",
+   "status": 200
+  },
+  {
+   "url": "https://missindianz.co.nz/vaishnavi-govindraj/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/sia-kher/",
+   "status": 404
+  },
+  {
+   "url": "https://missindianz.co.nz/author/rhythmhouse-nzgmail-com/page/2/",
+   "status": 200
+  }
+ ]
+}

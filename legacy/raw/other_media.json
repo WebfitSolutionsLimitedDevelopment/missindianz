@@ -1,0 +1,50 @@
+{
+ "https://missindianz.co.nz/wp-content/uploads/2025/08/Miss-IndiaNZ-2025-poster.pdf": {
+  "url": "https://missindianz.co.nz/wp-content/uploads/2025/08/Miss-IndiaNZ-2025-poster.pdf",
+  "mime": "application/pdf",
+  "title": "Miss IndiaNZ 2025 poster",
+  "local_path": "/Users/ravigupta/GitHub/missindianz-legacy-media/2025/08/Miss-IndiaNZ-2025-poster.pdf",
+  "status": 200,
+  "bytes": 18874249
+ },
+ "https://missindianz.co.nz/wp-content/uploads/2025/07/Miss-IndiaNZ-2025.mp4": {
+  "url": "https://missindianz.co.nz/wp-content/uploads/2025/07/Miss-IndiaNZ-2025.mp4",
+  "mime": "video/mp4",
+  "title": "Miss IndiaNZ 2025",
+  "local_path": "/Users/ravigupta/GitHub/missindianz-legacy-media/2025/07/Miss-IndiaNZ-2025.mp4",
+  "status": 200,
+  "bytes": 3900834
+ },
+ "https://missindianz.co.nz/wp-content/uploads/2025/07/Miss-IndiaNZ-2025-Sponsorship-Proposal.pdf": {
+  "url": "https://missindianz.co.nz/wp-content/uploads/2025/07/Miss-IndiaNZ-2025-Sponsorship-Proposal.pdf",
+  "mime": "application/pdf",
+  "title": "Miss IndiaNZ 2025 Sponsorship Proposal",
+  "local_path": "/Users/ravigupta/GitHub/missindianz-legacy-media/2025/07/Miss-IndiaNZ-2025-Sponsorship-Proposal.pdf",
+  "status": 200,
+  "bytes": 6752034
+ },
+ "https://missindianz.co.nz/wp-content/uploads/2024/05/MINZ-2024-Sqare-promo.mp4": {
+  "url": "https://missindianz.co.nz/wp-content/uploads/2024/05/MINZ-2024-Sqare-promo.mp4",
+  "mime": "video/mp4",
+  "title": "MINZ 2024 Sqare promo",
+  "local_path": "/Users/ravigupta/GitHub/missindianz-legacy-media/2024/05/MINZ-2024-Sqare-promo.mp4",
+  "status": 200,
+  "bytes": 13916711
+ },
+ "https://missindianz.co.nz/wp-content/uploads/2024/05/MINZ-2024-Insta-Promo-1.mp4": {
+  "url": "https://missindianz.co.nz/wp-content/uploads/2024/05/MINZ-2024-Insta-Promo-1.mp4",
+  "mime": "video/mp4",
+  "title": "MINZ 2024 Insta Promo 1",
+  "local_path": "/Users/ravigupta/GitHub/missindianz-legacy-media/2024/05/MINZ-2024-Insta-Promo-1.mp4",
+  "status": 200,
+  "bytes": 13453319
+ },
+ "https://missindianz.co.nz/wp-content/uploads/2023/09/MINZ-2023-Intro.mp4": {
+  "url": "https://missindianz.co.nz/wp-content/uploads/2023/09/MINZ-2023-Intro.mp4",
+  "mime": "video/mp4",
+  "title": "Miss IndiaNZ 2023",
+  "local_path": "/Users/ravigupta/GitHub/missindianz-legacy-media/2023/09/MINZ-2023-Intro.mp4",
+  "status": 200,
+  "bytes": 260168220
+ }
+}
