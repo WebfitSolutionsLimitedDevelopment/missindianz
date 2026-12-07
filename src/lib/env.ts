@@ -1,0 +1,9 @@
+export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
+export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '';
+export const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY ?? '';
+export const hasSupabase = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
+export const hasServiceRole = Boolean(SUPABASE_URL && SUPABASE_SERVICE_ROLE_KEY);
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.missindianz.co.nz').replace(/\/$/, '');
+export const NOTIFY_EMAIL = process.env.NOTIFY_EMAIL ?? 'events@rhythmhouse.co.nz';
+export const APPLICATIONS_BUCKET = 'missindianz-applications';
+export const PUBLIC_BUCKET = 'missindianz-public';

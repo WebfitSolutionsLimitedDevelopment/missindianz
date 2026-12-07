@@ -1,0 +1,546 @@
+{
+ "/images/site/hero-2025-crowning.webp": [
+  1000,
+  667
+ ],
+ "/images/site/hero-2025-finale.webp": [
+  2000,
+  1333
+ ],
+ "/images/site/celebration-2024.webp": [
+  2000,
+  1334
+ ],
+ "/images/site/auckland-town-hall.webp": [
+  1600,
+  1066
+ ],
+ "/images/site/twirl.webp": [
+  2000,
+  1484
+ ],
+ "/images/site/workshop.webp": [
+  1600,
+  1066
+ ],
+ "/images/site/industry.webp": [
+  1600,
+  1009
+ ],
+ "/images/site/contestants-group.webp": [
+  1600,
+  1066
+ ],
+ "/images/site/contestants-2024.webp": [
+  1600,
+  1067
+ ],
+ "/images/site/stage-qa.webp": [
+  1000,
+  667
+ ],
+ "/images/site/talent.webp": [
+  1000,
+  667
+ ],
+ "/images/site/dance.webp": [
+  1000,
+  667
+ ],
+ "/images/site/aotearoa.webp": [
+  1600,
+  1066
+ ],
+ "/images/site/fiji.webp": [
+  1600,
+  1023
+ ],
+ "/images/site/australia.webp": [
+  1600,
+  900
+ ],
+ "/images/site/misp-logo.webp": [
+  900,
+  491
+ ],
+ "/images/site/photoshoot.webp": [
+  1600,
+  1600
+ ],
+ "/images/site/heritage.webp": [
+  1200,
+  1200
+ ],
+ "/images/site/role-model.webp": [
+  900,
+  1351
+ ],
+ "/images/site/fashion-forward.webp": [
+  900,
+  1600
+ ],
+ "/images/site/runway-wide.webp": [
+  1840,
+  706
+ ],
+ "/images/site/winner-2025.webp": [
+  900,
+  1350
+ ],
+ "/images/site/winner-2024.webp": [
+  900,
+  1349
+ ],
+ "/images/site/winner-2023.webp": [
+  900,
+  1351
+ ],
+ "/images/site/desi-threads.webp": [
+  900,
+  1260
+ ],
+ "/images/people/dharmesh-parikh.webp": [
+  900,
+  1351
+ ],
+ "/images/people/swapna-joshi.webp": [
+  900,
+  1350
+ ],
+ "/images/people/hemant-parikh.webp": [
+  900,
+  1347
+ ],
+ "/images/people/mahima-shukla-chopra.webp": [
+  800,
+  1200
+ ],
+ "/images/people/duane-evans.webp": [
+  900,
+  1391
+ ],
+ "/images/people/nirang-desai.webp": [
+  900,
+  1350
+ ],
+ "/images/people/maria-siayngco.webp": [
+  900,
+  1260
+ ],
+ "/images/people/parita-pathak-bose.webp": [
+  880,
+  1232
+ ],
+ "/images/people/shereena-sumeran.webp": [
+  859,
+  1292
+ ],
+ "/images/contestants/2024/noor-randhawa.webp": [
+  900,
+  1349
+ ],
+ "/images/contestants/2024/zeenat-azad.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/ambika-krishnamoorthy.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/sharon-verma.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/yajna-singh.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/risha-sapaliga.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/amrit-kaur.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/vandana-patel.webp": [
+  900,
+  1349
+ ],
+ "/images/contestants/2024/vaishnavi-manatkar.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/carolin-biju.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/angella-gogna.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/aparna-chempothinkal.webp": [
+  900,
+  1352
+ ],
+ "/images/contestants/2024/daksha-thakur.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/gurneet-kaur.webp": [
+  900,
+  1349
+ ],
+ "/images/contestants/2024/karan-randhawa.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/mannat-sareen.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/mitangi-patel.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/reena-goyal.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/shruti-chadha.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2024/sindhu-kalamraju.webp": [
+  900,
+  1350
+ ],
+ "/images/contestants/2023/pooja-patel.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/manvika-seth.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/ann-maria-alex.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/anika-mulye.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/ann-mary-roni.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/chinnumol-jose.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/gayathri-jayapal.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/kanika-dua.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/khushi-kapoor.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/komal-sarpal.webp": [
+  563,
+  1000
+ ],
+ "/images/contestants/2023/maanvi-sami.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/nidhi-sharma.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/nishithini-veeranah.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/noor-diwan.webp": [
+  563,
+  1000
+ ],
+ "/images/contestants/2023/riya-francis.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/shaina-kiran.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/sanshi-baweja.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/sargam-polra.webp": [
+  563,
+  1000
+ ],
+ "/images/contestants/2023/shereen-bakshi.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/sonia-ramani.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/sia-kher.webp": [
+  667,
+  1000
+ ],
+ "/images/contestants/2023/vaishnavi-govindraj.webp": [
+  667,
+  1000
+ ],
+ "/images/gallery/2022/01.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2022/02.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2022/03.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2022/04.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2022/05.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2022/06.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2022/07.webp": [
+  1600,
+  903
+ ],
+ "/images/gallery/2022/08.webp": [
+  1600,
+  976
+ ],
+ "/images/gallery/2023/01.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2023/02.webp": [
+  1024,
+  683
+ ],
+ "/images/gallery/2023/03.webp": [
+  1600,
+  2401
+ ],
+ "/images/gallery/2023/04.webp": [
+  1600,
+  2401
+ ],
+ "/images/gallery/2023/05.webp": [
+  1600,
+  2401
+ ],
+ "/images/gallery/2023/06.webp": [
+  1600,
+  2401
+ ],
+ "/images/gallery/2023/07.webp": [
+  1600,
+  2401
+ ],
+ "/images/gallery/2023/08.webp": [
+  1600,
+  2400
+ ],
+ "/images/gallery/2023/09.webp": [
+  916,
+  1374
+ ],
+ "/images/gallery/2023/10.webp": [
+  1440,
+  2560
+ ],
+ "/images/gallery/2023/11.webp": [
+  1600,
+  2401
+ ],
+ "/images/gallery/2023/12.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2024/01.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2024/02.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2024/03.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2024/04.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2024/05.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2024/06.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2024/07.webp": [
+  1600,
+  761
+ ],
+ "/images/gallery/2024/08.webp": [
+  1600,
+  694
+ ],
+ "/images/gallery/2024/09.webp": [
+  900,
+  600
+ ],
+ "/images/gallery/2024/10.webp": [
+  1600,
+  1188
+ ],
+ "/images/gallery/2025/01.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/02.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/03.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/04.webp": [
+  1000,
+  1500
+ ],
+ "/images/gallery/2025/05.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/06.webp": [
+  1000,
+  1500
+ ],
+ "/images/gallery/2025/07.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/08.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/09.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/10.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2025/11.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/12.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/13.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/14.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/15.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/16.webp": [
+  1000,
+  667
+ ],
+ "/images/gallery/2025/17.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/2025/18.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/2025/19.webp": [
+  1600,
+  823
+ ],
+ "/images/gallery/archive/01.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/archive/02.webp": [
+  1600,
+  866
+ ],
+ "/images/gallery/archive/03.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/archive/04.webp": [
+  1600,
+  1067
+ ],
+ "/images/gallery/archive/05.webp": [
+  1400,
+  934
+ ],
+ "/images/gallery/archive/06.webp": [
+  1400,
+  934
+ ],
+ "/images/gallery/archive/07.webp": [
+  1400,
+  934
+ ],
+ "/images/gallery/archive/08.webp": [
+  1600,
+  1230
+ ],
+ "/images/gallery/archive/09.webp": [
+  1600,
+  1066
+ ],
+ "/images/gallery/archive/10.webp": [
+  1600,
+  1068
+ ],
+ "/images/gallery/archive/11.webp": [
+  1600,
+  1600
+ ]
+}
