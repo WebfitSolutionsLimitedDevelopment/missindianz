@@ -39,7 +39,7 @@ export default async function About() {
             <p>Contestants take part in workshops on confidence, communication, teamwork, camera presence and handling judgement. They learn from people who work in film, television, fashion, media and dance, and they finish the season on one of the biggest stages in the Kiwi-Indian calendar.</p>
             <p>Our past participants, runners-up and winners come from every background, and many have gone on to careers in medicine, law, finance, media, entertainment and community leadership.</p>
           </div>
-          <div className="frame reveal ratio-land"><Img src="/images/site/workshop.webp" alt="Contestants in a Rhythm House training workshop" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /></div>
+          <div className="frame reveal ratio-land"><Img src="/images/site/contestants-2024.webp" alt="Miss IndiaNZ 2024 contestants at a training workshop" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /></div>
         </div>
       </section>
 

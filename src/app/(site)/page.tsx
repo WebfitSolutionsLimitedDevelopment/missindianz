@@ -110,11 +110,14 @@ export default async function Home() {
 
       <section className="section dark" id="pathway" style={{ position: 'relative', overflow: 'hidden' }}>
         <div className="wrap">
-          <div className="split wide-left" style={{ alignItems: 'end', marginBottom: 56 }}>
+          <div className="split wide-left pathway-head">
             <SectionHead eyebrow="The pathway" title={<>From Aotearoa to the <em className="gold">South Pacific</em></>} lead="Miss IndiaNZ is the national stage through which selected New Zealand contestants progress to Miss India South Pacific, bringing together representatives from Australia, Fiji and New Zealand." />
-            <div className="reveal misp-logo">
-              <Img src="/images/site/misp-logo.webp" alt="Miss India South Pacific logo" sizes="320px" />
-            </div>
+            {(() => {
+              const logo = <Image src="/images/brand/misp-logo-gold.png" alt="Miss India South Pacific" width={840} height={618} sizes="(max-width: 900px) 200px, 300px" />;
+              return settings.mispUrl
+                ? <a href={settings.mispUrl} target="_blank" rel="noopener" className="reveal misp-logo" aria-label="Visit Miss India South Pacific">{logo}</a>
+                : <div className="reveal misp-logo">{logo}</div>;
+            })()}
           </div>
           <div className="pathway reveal">
             <div><span className="step">Step one</span><h3>Apply</h3><p>Register your interest online with three recent photographs. Shortlisted applicants are invited to audition.</p></div>

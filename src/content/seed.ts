@@ -39,7 +39,7 @@ export const seed: SiteData = {
     instagramHandle: 'missindianz',
     instagramPosts: [],
     sponsorshipProposalUrl: null,
-    mispUrl: null,
+    mispUrl: 'https://www.missindiasouthpacific.com',
     contactEmail: 'events@rhythmhouse.co.nz',
     contactPhone: '+64 21 272 7454',
   },

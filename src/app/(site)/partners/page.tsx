@@ -48,12 +48,12 @@ export default async function Partners() {
             {settings.sponsorshipProposalUrl ? (
               <div className="btn-row"><a href={settings.sponsorshipProposalUrl} className="btn" target="_blank" rel="noopener">Download the {settings.season} proposal (PDF)</a></div>
             ) : (
-              <p style={{ color: '#9aa2b9' }}>The {settings.season} proposal is being finalised. Send an enquiry and we’ll email it to you as soon as it’s ready.</p>
+              <p style={{ color: 'rgba(255,255,255,.7)' }}>The {settings.season} proposal is being finalised. Send an enquiry and we’ll email it to you as soon as it’s ready.</p>
             )}
             <div className="frame" style={{ marginTop: 40, maxWidth: 420 }}><Img src="/images/site/desi-threads.webp" alt="Sneha Saini of partner Desi Threads" sizes="420px" /></div>
             <p style={{ marginTop: 34, fontSize: '.95rem' }}>In 2025, partner <strong style={{ color: 'var(--ivory)' }}>Desi Threads</strong> met every contestant one-on-one and curated a custom lehenga for each of them, a collaboration celebrating individuality and Indian craftsmanship.</p>
           </div>
-          <div className="reveal light-box" style={{ background: 'var(--ivory)', padding: 'clamp(24px, 4vw, 48px)', color: 'var(--ink)' }}>
+          <div className="reveal light-box enquiry-box" style={{ background: 'var(--ivory)', padding: 'clamp(24px, 4vw, 48px)', color: 'var(--ink)' }}>
             <h3>Sponsorship enquiry</h3>
             <EnquiryForm kind="sponsorship" orgField="Organisation" messageLabel="What would you like to achieve as a partner?" submitLabel="Send enquiry" />
           </div>
