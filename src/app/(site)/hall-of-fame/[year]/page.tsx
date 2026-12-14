@@ -95,7 +95,7 @@ export default async function Year({ params }: P) {
         <section className="section">
           <div className="wrap">
             <SectionHead eyebrow="Judging panel" title={`${year} judges`} />
-            <div className="grid-3">
+            <div className="grid-3 center-row">
               {judges.map((p) => (
                 <article className="person reveal" key={p.id}>
                   {p.photo && <Img src={p.photo} alt={p.name} sizes="(max-width: 640px) 100vw, 33vw" />}

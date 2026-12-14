@@ -31,6 +31,8 @@ export const getSiteData = cache(async (): Promise<SiteData> => {
   ]);
   const settings = { ...seed.settings } as Settings;
   for (const r of settingsRows) (settings as Record<string, unknown>)[r.key] = r.value;
+  // An empty value saved in admin should not hide the South Pacific links.
+  if (!settings.mispUrl) settings.mispUrl = seed.settings.mispUrl;
   return {
     settings,
     dates: dates.filter((d) => d.season === settings.season).sort(bySort),

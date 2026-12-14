@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -118,14 +119,11 @@ export default async function Competition() {
             <p>Miss India South Pacific brings together representatives from Australia, Fiji and New Zealand on one international stage. It was created by the team behind Miss IndiaNZ, but the two are separate competitions, each with its own identity, website and title.</p>
             {settings.mispUrl && <a href={settings.mispUrl} className="link-arrow" target="_blank" rel="noopener">Visit Miss India South Pacific →</a>}
           </div>
-          <div className="reveal" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
-            {[['aotearoa', 'New Zealand'], ['australia', 'Australia'], ['fiji', 'Fiji']].map(([f, l]) => (
-              <figure key={f} style={{ margin: 0 }}>
-                <div className="card-img" style={{ aspectRatio: '3/4' }}><Img src={`/images/site/${f}.webp`} alt={l} sizes="20vw" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /></div>
-                <figcaption className="eyebrow" style={{ marginTop: 10 }}>{l}</figcaption>
-              </figure>
-            ))}
-          </div>
+          <a href={settings.mispUrl ?? '#'} target="_blank" rel="noopener" className="reveal misp-card">
+            <Image src="/images/brand/misp-logo-gold.png" alt="Miss India South Pacific" width={840} height={618} sizes="260px" />
+            <span className="misp-nations">Australia · Fiji · New Zealand</span>
+            <span className="link-arrow">Visit the website →</span>
+          </a>
         </div>
       </section>
 

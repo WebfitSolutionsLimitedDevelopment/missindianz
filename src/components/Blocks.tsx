@@ -29,19 +29,32 @@ export function WinnerCard({ w }: { w: Winner }) {
 
 export function SponsorWall({ sponsors }: { sponsors: Sponsor[] }) {
   const tiers = Array.from(new Set(sponsors.map((s) => s.tier)));
+  const card = (s: Sponsor, label?: string) => {
+    const inner = (
+      <>
+        {label && <small>{label}</small>}
+        {s.logo_url ? <Image src={s.logo_url} alt={s.name} width={200} height={64} /> : <span>{s.name}</span>}
+      </>
+    );
+    const cls = label ? 'sponsor sponsor-feature' : 'sponsor';
+    return s.website
+      ? <a key={s.id} className={cls} href={s.website} target="_blank" rel="noopener sponsored">{inner}</a>
+      : <div key={s.id} className={cls}>{inner}</div>;
+  };
+  // Tiers with a single partner (presenting, co-presenting, travel) read better side by side as headline cards.
+  const solo = tiers.filter((t) => sponsors.filter((s) => s.tier === t).length === 1);
+  const multi = tiers.filter((t) => !solo.includes(t));
   return (
     <>
-      {tiers.map((t) => (
+      {solo.length > 0 && (
+        <div className="sponsor-features reveal">
+          {solo.map((t) => card(sponsors.find((s) => s.tier === t)!, t))}
+        </div>
+      )}
+      {multi.map((t) => (
         <div className="sponsor-tier reveal" key={t}>
           <h4>{t}</h4>
-          <div className="sponsor-grid">
-            {sponsors.filter((s) => s.tier === t).map((s) => {
-              const inner = s.logo_url ? <Image src={s.logo_url} alt={s.name} width={200} height={64} /> : <span>{s.name}</span>;
-              return s.website ? (
-                <a key={s.id} className="sponsor" href={s.website} target="_blank" rel="noopener sponsored">{inner}</a>
-              ) : <div key={s.id} className="sponsor">{inner}</div>;
-            })}
-          </div>
+          <div className="sponsor-grid">{sponsors.filter((s) => s.tier === t).map((s) => card(s))}</div>
         </div>
       ))}
     </>

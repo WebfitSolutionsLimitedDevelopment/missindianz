@@ -18,7 +18,7 @@ export default async function Gallery() {
     <>
       <PageHero short image="/images/site/dance.webp" eyebrow="Gallery" title="Moments from the stage" lead="Organised by year. Tap any photo to view it full size." />
       <section className="section">
-        <div className="wrap grid-3">
+        <div className="wrap albums">
           {years.map((y) => {
             const imgs = data.gallery.filter((g) => g.year === y);
             return (
