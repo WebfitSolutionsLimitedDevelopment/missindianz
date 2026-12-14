@@ -17,8 +17,8 @@ export default async function HallOfFame() {
   const crowned = data.winners.filter((w) => w.title === 'Miss IndiaNZ').sort((a, b) => b.year - a.year);
   return (
     <>
-      <PageHero short eyebrow="Twenty-five years of title-holders" title={<>Hall of <em>Fame</em></>} lead="Every title-holder joins a sisterhood that now spans more than two decades, from chartered accountants to dance-school founders.">
-        <nav className="tabs" style={{ margin: 0 }} aria-label="Jump to a year">
+      <PageHero image="/images/site/celebration-2024.webp" eyebrow="Twenty-five years of title-holders" title={<>Hall of <em>Fame</em></>} lead="Every title-holder joins a sisterhood that now spans more than two decades, from chartered accountants to dance-school founders.">
+        <nav className="tabs" style={{ margin: '28px 0 0' }} aria-label="Years">
           {years.slice(0, 6).map((y) => <Link key={y} href={`/hall-of-fame/${y}`}>{y}</Link>)}
           <a href="#archive">All years</a>
         </nav>
@@ -30,16 +30,16 @@ export default async function HallOfFame() {
           const court = yearWinners.filter((x) => x.photo && /runner/i.test(x.title)).slice(0, 3);
           const others = yearWinners.filter((x) => !court.includes(x));
           return (
-            <section className="hof-year" key={w.id}>
-              <div className="hof-num"><Link href={`/hall-of-fame/${w.year}`}>{w.year}</Link></div>
+            <section className="hof-year" key={w.id} id={`y${w.year}`}>
               <div>
                 <div className="hof-lead reveal">
-                  <div className="ph">{w.photo && <Img src={w.photo} alt={`${w.name}, Miss IndiaNZ ${w.year}`} sizes="(max-width: 900px) 100vw, 40vw" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 15%' }} />}</div>
+                  <div className="ph"><span className="hof-badge">Miss IndiaNZ {w.year}</span>{w.photo && <Img src={w.photo} alt={`${w.name}, Miss IndiaNZ ${w.year}`} sizes="(max-width: 900px) 100vw, 40vw" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 15%' }} />}</div>
                   <div>
-                    <div className="eyebrow">Miss IndiaNZ {w.year}{e?.venue ? ` · ${e.venue}` : ''}</div>
+                    <div className="hof-num">{w.year}</div>
                     <h2>{w.name}</h2>
+                    {e?.venue && <div className="hof-sub">Crowned at {e.venue}</div>}
                     {w.story ? <p>{w.story}</p> : e?.date_text ? <p>Crowned {e.date_text}{e.venue ? ` at ${e.venue}` : ''}.</p> : null}
-                    <Link href={`/hall-of-fame/${w.year}`} className="link-arrow">Results, contestants and video</Link>
+                    <div className="btn-row"><Link href={`/hall-of-fame/${w.year}`} className="btn btn-dark">Full {w.year} results</Link></div>
                   </div>
                 </div>
                 {court.length > 0 && (
