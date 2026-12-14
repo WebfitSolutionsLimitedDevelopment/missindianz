@@ -25,10 +25,10 @@ export default async function Competition() {
   const { settings, dates, fees } = await getSiteData();
   return (
     <>
-      <PageHero image="/images/site/stage-qa.webp" eyebrow={`Miss IndiaNZ ${settings.season}`} title="How the competition works" lead="From your first registration to the crowning night: everything you need to know before you apply." />
+      <PageHero image="/images/gallery/2025/18.webp" eyebrow={`Miss IndiaNZ ${settings.season}`} title="How the competition works" lead="From your first registration to the crowning night: everything you need to know before you apply." />
 
-      <nav className="section-sm paper" aria-label="On this page" style={{ paddingBlock: 24, borderBottom: '1px solid var(--line)' }}>
-        <div className="wrap tabs" style={{ margin: 0 }}>
+      <nav aria-label="On this page" style={{ paddingBlock: 20, borderBottom: '1px solid var(--line)' }}>
+        <div className="wrap tabs" style={{ marginBlock: 0 }}>
           {[['eligibility', 'Eligibility'], ['process', 'Selection'], ['rounds', 'Rounds & titles'], ['judging', 'Judging'], ['dates', 'Dates & fees'], ['pathway', 'South Pacific pathway'], ['faq', 'FAQs']].map(([id, l]) => <a key={id} href={`#${id}`}>{l}</a>)}
         </div>
       </nav>
@@ -93,7 +93,7 @@ export default async function Competition() {
         </div>
       </section>
 
-      <section className="section dark" id="dates">
+      <section className="section paper" id="dates">
         <div className="wrap split" style={{ alignItems: 'start' }}>
           <div className="reveal">
             <div className="eyebrow">{settings.season} season</div>
@@ -103,7 +103,7 @@ export default async function Competition() {
           <div className="reveal">
             <div className="eyebrow">Fees</div>
             <h2>Entry fees</h2>
-            <dl className="dates">{fees.map((f) => <div key={f.id}><dt>{f.label}{f.note && <><br /><small style={{ color: '#9aa2b9', fontWeight: 400 }}>{f.note}</small></>}</dt><dd>{f.amount_text}</dd></div>)}</dl>
+            <dl className="dates">{fees.map((f) => <div key={f.id}><dt>{f.label}{f.note && <><br /><small style={{ color: 'var(--muted)', fontWeight: 400 }}>{f.note}</small></>}</dt><dd>{f.amount_text}</dd></div>)}</dl>
             <div className="btn-row"><Link href="/enter" className="btn">{settings.announcement.ctaLabel}</Link></div>
           </div>
         </div>

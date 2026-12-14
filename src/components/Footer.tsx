@@ -12,7 +12,6 @@ export default function Footer({ settings }: { settings: Settings }) {
           <div>
             <Link href="/" className="brand" aria-label="Miss IndiaNZ home">
               <span className="brand-name">Miss India<b>NZ</b></span>
-              <span className="brand-sub">Est. 2002 · Aotearoa</span>
             </Link>
             <p style={{ marginTop: 22, maxWidth: '36ch' }}>
               New Zealand&apos;s national platform for young Kiwi-Indian women: confidence, culture and leadership on one stage since 2002.
@@ -51,6 +50,7 @@ export default function Footer({ settings }: { settings: Settings }) {
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Rhythm House Ltd. All rights reserved.</span>
           <span><Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link></span>
+          <span className="credit">Powered by <a href="https://webfitt.com" target="_blank" rel="noopener">Webfit Solutions Limited</a></span>
         </div>
       </div>
     </footer>
