@@ -37,9 +37,9 @@ export default async function Year({ params }: P) {
   const hasGallery = data.gallery.some((g) => g.year === String(year));
   return (
     <>
-      <PageHero image={e?.cover_image ?? crown?.photo ?? '/images/site/celebration-2024.webp'} eyebrow={[e?.edition, e?.venue].filter(Boolean).join(' · ') || 'Hall of Fame'} title={e?.title ?? `Miss IndiaNZ ${year}`} lead={e?.date_text ?? undefined} />
-      <nav className="paper" style={{ borderBottom: '1px solid var(--line)', padding: '20px 0' }} aria-label="Years">
-        <div className="wrap tabs" style={{ margin: 0 }}>
+      <PageHero short eyebrow={[e?.edition, e?.venue].filter(Boolean).join(' · ') || 'Hall of Fame'} title={e?.title ?? `Miss IndiaNZ ${year}`} lead={e?.date_text ?? undefined} />
+      <nav style={{ borderBottom: '1px solid var(--line)', padding: '18px 0 0' }} aria-label="Years">
+        <div className="wrap tabs" style={{ marginBottom: 18 }}>
           <Link href="/hall-of-fame">All years</Link>
           {years.map((y) => <Link key={y} href={`/hall-of-fame/${y}`} aria-current={y === year ? 'page' : undefined}>{y}</Link>)}
         </div>
@@ -48,7 +48,7 @@ export default async function Year({ params }: P) {
       <section className="section">
         <div className="wrap split wide-right" style={{ alignItems: 'start' }}>
           {crown?.photo ? (
-            <div className="frame reveal ratio-portrait"><Img src={crown.photo} alt={`${crown.name}, Miss IndiaNZ ${year}`} style={{ width: '100%', height: '100%', objectFit: 'cover' }} /></div>
+            <div className="frame reveal ratio-portrait"><Img src={crown.photo} alt={`${crown.name}, Miss IndiaNZ ${year}`} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 15%' }} /></div>
           ) : <div />}
           <div className="reveal">
             {crown && <><div className="eyebrow">Miss IndiaNZ {year}</div><h2>{crown.name}</h2>{crown.story && <p className="lead">{crown.story}</p>}</>}
@@ -59,7 +59,7 @@ export default async function Year({ params }: P) {
                 <dl className="winners-list">{winners.map((w) => <div key={w.id}><dt>{w.title}</dt><dd>{w.name}{w.city ? <small style={{ display: 'block', fontFamily: 'var(--font-body)', fontSize: '.75rem', color: 'var(--muted)' }}>{w.city}</small> : null}</dd></div>)}</dl>
               </>
             ) : <p className="notice">Full results for {year} will be added soon.</p>}
-            {hasGallery && <div className="btn-row"><Link href={`/gallery/${year}`} className="btn btn-line">View {year} gallery</Link></div>}
+            {hasGallery && <div className="btn-row"><Link href={`/gallery/${year}`} className="link-arrow">View {year} gallery</Link></div>}
           </div>
         </div>
       </section>
@@ -82,7 +82,7 @@ export default async function Year({ params }: P) {
             <div className="contestants">
               {contestants.map((c) => (
                 <figure key={c.id} className="reveal">
-                  {c.photo ? <Img src={c.photo} alt={`${c.name}, Miss IndiaNZ ${year} contestant`} sizes="(max-width: 640px) 50vw, 200px" style={{ width: '100%', aspectRatio: '2/3', objectFit: 'cover' }} /> : <div style={{ aspectRatio: '2/3', background: 'var(--ivory-2)' }} />}
+                  {c.photo ? <Img src={c.photo} alt={`${c.name}, Miss IndiaNZ ${year} contestant`} sizes="(max-width: 640px) 50vw, 200px" style={{ width: '100%', aspectRatio: '3/4', objectFit: 'cover', objectPosition: '50% 12%' }} /> : <div style={{ aspectRatio: '3/4', background: 'var(--ivory-2)' }} />}
                   <figcaption>{c.name}</figcaption>
                 </figure>
               ))}

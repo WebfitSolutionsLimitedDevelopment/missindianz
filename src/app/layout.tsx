@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from 'next';
-import { Cormorant_Garamond, Manrope } from 'next/font/google';
+import { Bodoni_Moda, Jost } from 'next/font/google';
 import './globals.css';
 import Analytics from '@/components/Analytics';
 import { getSiteData } from '@/lib/content';
 import { SITE_URL } from '@/lib/env';
 
-const cormorant = Cormorant_Garamond({ subsets: ['latin'], weight: ['400', '500', '600'], style: ['normal', 'italic'], variable: '--font-cormorant', display: 'swap' });
-const manrope = Manrope({ subsets: ['latin'], weight: ['300', '400', '500', '600'], variable: '--font-manrope', display: 'swap' });
+const bodoni = Bodoni_Moda({ subsets: ['latin'], style: ['normal', 'italic'], axes: ['opsz'], variable: '--font-bodoni', display: 'swap' });
+const jost = Jost({ subsets: ['latin'], weight: ['300', '400', '500'], variable: '--font-jost', display: 'swap' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', siteName: 'Miss IndiaNZ', locale: 'en_NZ', images: ['/images/site/hero-2025-crowning.webp'] },
   twitter: { card: 'summary_large_image' },
 };
-export const viewport: Viewport = { themeColor: '#0b1430' };
+export const viewport: Viewport = { themeColor: '#fbf9f5' };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const { settings } = await getSiteData();
@@ -26,7 +26,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     sameAs: [`https://www.instagram.com/${settings.instagramHandle}/`, 'https://www.facebook.com/MissIndiaNZ/', 'https://vimeo.com/rhythmhouse'],
   };
   return (
-    <html lang="en-NZ" className={`${cormorant.variable} ${manrope.variable}`}>
+    <html lang="en-NZ" className={`${bodoni.variable} ${jost.variable}`}>
       <body>
         {children}
         <Analytics />

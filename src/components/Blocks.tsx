@@ -59,17 +59,17 @@ export function SponsorMarquee({ sponsors }: { sponsors: Sponsor[] }) {
   );
 }
 
-export function CtaBand({ settings, image = '/images/site/twirl.webp', title, body }: { settings: Settings; image?: string; title?: React.ReactNode; body?: string }) {
+export function CtaBand({ settings, image = '/images/site/stage-qa.webp', title, body }: { settings: Settings; image?: string; title?: React.ReactNode; body?: string }) {
   return (
-    <section className="page-hero" style={{ minHeight: '70vh', alignItems: 'center' }}>
-      <Image src={image} alt="" fill sizes="100vw" style={{ objectFit: 'cover' }} />
-      <div className="wrap center on-image" style={{ padding: '120px 0' }}>
+    <section className="dark cta-band">
+      <div className="cta-photo"><Image src={image} alt="" fill sizes="(max-width: 900px) 100vw, 50vw" style={{ objectFit: 'cover' }} /></div>
+      <div className="cta-copy reveal">
         <div className="eyebrow">Miss IndiaNZ {settings.season}</div>
-        <h2 style={{ color: 'var(--ivory)', maxWidth: '18ch', marginInline: 'auto', fontWeight: 400 }}>{title ?? <>Your story deserves a <em className="gold">stage</em></>}</h2>
-        <p className="lead" style={{ color: 'rgba(248,244,235,.85)' }}>{body ?? 'Registrations of interest are open. It takes about ten minutes, and three recent photographs.'}</p>
+        <h2>{title ?? <>Your story deserves a <em className="gold">stage</em></>}</h2>
+        <p className="lead">{body ?? 'Registrations of interest are open. It takes about ten minutes, and three recent photographs.'}</p>
         <div className="btn-row">
           <Link href="/enter" className="btn">{settings.announcement.ctaLabel}</Link>
-          <Link href="/competition" className="btn btn-ghost">How it works</Link>
+          <Link href="/competition" className="link-arrow">How it works</Link>
         </div>
       </div>
     </section>

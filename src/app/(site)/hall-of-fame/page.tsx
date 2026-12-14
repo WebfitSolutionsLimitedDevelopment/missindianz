@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import Img from '@/components/Img';
-import { SectionHead, WinnerCard } from '@/components/Blocks';
+import { SectionHead } from '@/components/Blocks';
 import { getSiteData, hallYears } from '@/lib/content';
 
 export const metadata: Metadata = {
@@ -17,24 +17,59 @@ export default async function HallOfFame() {
   const crowned = data.winners.filter((w) => w.title === 'Miss IndiaNZ').sort((a, b) => b.year - a.year);
   return (
     <>
-      <PageHero image="/images/site/celebration-2024.webp" eyebrow="Hall of Fame" title="Crowned on our stage" lead="Twenty-five years of winners, contestants and the women they became." />
-      <section className="section">
+      <PageHero short eyebrow="Twenty-five years of title-holders" title={<>Hall of <em>Fame</em></>} lead="Every title-holder joins a sisterhood that now spans more than two decades, from chartered accountants to dance-school founders.">
+        <nav className="tabs" style={{ margin: 0 }} aria-label="Jump to a year">
+          {years.slice(0, 6).map((y) => <Link key={y} href={`/hall-of-fame/${y}`}>{y}</Link>)}
+          <a href="#archive">All years</a>
+        </nav>
+      </PageHero>
+      <div className="wrap">
+        {crowned.map((w) => {
+          const e = data.events.find((x) => x.year === w.year);
+          const yearWinners = data.winners.filter((x) => x.year === w.year && x.id !== w.id).sort((a, b) => a.sort - b.sort);
+          const court = yearWinners.filter((x) => x.photo && /runner/i.test(x.title)).slice(0, 3);
+          const others = yearWinners.filter((x) => !court.includes(x));
+          return (
+            <section className="hof-year" key={w.id}>
+              <div className="hof-num"><Link href={`/hall-of-fame/${w.year}`}>{w.year}</Link></div>
+              <div>
+                <div className="hof-lead reveal">
+                  <div className="ph">{w.photo && <Img src={w.photo} alt={`${w.name}, Miss IndiaNZ ${w.year}`} sizes="(max-width: 900px) 100vw, 40vw" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 15%' }} />}</div>
+                  <div>
+                    <div className="eyebrow">Miss IndiaNZ {w.year}{e?.venue ? ` · ${e.venue}` : ''}</div>
+                    <h2>{w.name}</h2>
+                    {w.story ? <p>{w.story}</p> : e?.date_text ? <p>Crowned {e.date_text}{e.venue ? ` at ${e.venue}` : ''}.</p> : null}
+                    <Link href={`/hall-of-fame/${w.year}`} className="link-arrow">Results, contestants and video</Link>
+                  </div>
+                </div>
+                {court.length > 0 && (
+                  <div className="hof-court">
+                    {court.map((c) => (
+                      <figure key={c.id} className="reveal" style={{ margin: 0 }}>
+                        <div className="ph"><Img src={c.photo!} alt={`${c.name}, ${c.title} ${c.year}`} sizes="(max-width: 900px) 33vw, 22vw" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 12%' }} /></div>
+                        <h3>{c.name}</h3><span>{c.title.replace('1st', 'First').replace('2nd', 'Second')}</span>
+                      </figure>
+                    ))}
+                  </div>
+                )}
+                {others.length > 0 && (
+                  <dl className="winners-list reveal">{others.map((x) => <div key={x.id}><dt>{x.title}</dt><dd>{x.name}</dd></div>)}</dl>
+                )}
+              </div>
+            </section>
+          );
+        })}
+      </div>
+      <section className="section paper" id="archive">
         <div className="wrap">
-          <SectionHead eyebrow="Title-holders" title="Miss IndiaNZ winners" />
-          <div className="grid-3">{crowned.map((w) => <WinnerCard key={w.id} w={w} />)}</div>
-        </div>
-      </section>
-      <section className="section paper">
-        <div className="wrap">
-          <SectionHead eyebrow="Archive" title="Results by year" lead="Results, contestants, judges and videos from each season." />
-          <div className="grid-4">
+          <SectionHead eyebrow="Archive" title="Every season" lead="Results, contestants, judges and videos from each year." />
+          <div className="hof-archive">
             {years.map((y) => {
               const e = data.events.find((x) => x.year === y);
               const w = data.winners.find((x) => x.year === y && x.title === 'Miss IndiaNZ');
               return (
-                <Link href={`/hall-of-fame/${y}`} key={y} className="reveal">
-                  <div className="card-img ratio-portrait">{(e?.cover_image ?? w?.photo) && <Img src={(e?.cover_image ?? w?.photo)!} alt={`Miss IndiaNZ ${y}`} sizes="(max-width: 640px) 50vw, 25vw" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />}</div>
-                  <div className="card-caption"><span className="kicker">{e?.venue ?? 'Miss IndiaNZ'}</span><h3>{y}</h3>{w && <p>Winner: {w.name}</p>}</div>
+                <Link href={`/hall-of-fame/${y}`} key={y}>
+                  <b>{y}</b><span>{w ? w.name : e?.venue ?? 'Results'}</span>
                 </Link>
               );
             })}
@@ -53,7 +88,7 @@ export default async function HallOfFame() {
               <li style={{ borderColor: 'var(--line-dark)' }}><strong>Inspirational qualities:</strong> integrity, resilience and empathy</li>
               <li style={{ borderColor: 'var(--line-dark)' }}><strong>Cultural integration:</strong> promoting a harmonious blend of Indian heritage and life in Aotearoa</li>
             </ul>
-            <div className="btn-row"><Link href="/contact?topic=nomination" className="btn btn-ghost">Nominate a former contestant</Link></div>
+            <div className="btn-row"><Link href="/contact?topic=nomination" className="btn">Nominate a former contestant</Link></div>
           </div>
           <div className="frame reveal ratio-portrait"><Img src="/images/site/role-model.webp" alt="A former contestant speaking on stage" style={{ width: '100%', height: '100%', objectFit: 'cover' }} /></div>
         </div>
