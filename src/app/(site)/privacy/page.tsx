@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: 'Privacy policy', description: 'How M
 export default function Privacy() {
   return (
     <>
-      <PageHero short image="/images/site/contestants-group.webp" eyebrow="Legal" title="Privacy policy" />
+      <PageHero short image="/images/site/auckland-town-hall.webp" eyebrow="Legal" title="Privacy policy" />
       <section className="section">
         <div className="narrow prose">
           <p>Miss IndiaNZ is produced by Rhythm House Ltd (“we”, “us”). We handle personal information in line with the New Zealand Privacy Act 2020.</p>

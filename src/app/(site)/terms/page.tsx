@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: 'Terms & conditions', description: 'T
 export default function Terms() {
   return (
     <>
-      <PageHero short image="/images/site/contestants-group.webp" eyebrow="Legal" title="Terms & conditions" />
+      <PageHero short image="/images/site/auckland-town-hall.webp" eyebrow="Legal" title="Terms & conditions" />
       <section className="section">
         <div className="narrow prose">
           <p className="notice">This is a summary of the main terms of entry. Finalists receive a full contestant agreement, with the season’s schedule and any participation fee, before accepting a place.</p>
