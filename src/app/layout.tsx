@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from 'next';
-import { Bodoni_Moda, Jost } from 'next/font/google';
+import { Playfair_Display, Inter } from 'next/font/google';
 import './globals.css';
 import Analytics from '@/components/Analytics';
 import { getSiteData } from '@/lib/content';
 import { SITE_URL } from '@/lib/env';
 
-const bodoni = Bodoni_Moda({ subsets: ['latin'], style: ['normal', 'italic'], axes: ['opsz'], variable: '--font-bodoni', display: 'swap' });
-const jost = Jost({ subsets: ['latin'], weight: ['300', '400', '500'], variable: '--font-jost', display: 'swap' });
+const playfair = Playfair_Display({ subsets: ['latin'], weight: ['400', '500', '600'], style: ['normal', 'italic'], variable: '--font-playfair', display: 'swap' });
+const inter = Inter({ subsets: ['latin'], weight: ['300', '400', '500', '600'], variable: '--font-inter', display: 'swap' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -15,18 +15,18 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', siteName: 'Miss IndiaNZ', locale: 'en_NZ', images: ['/images/site/hero-2025-crowning.webp'] },
   twitter: { card: 'summary_large_image' },
 };
-export const viewport: Viewport = { themeColor: '#fbf9f5' };
+export const viewport: Viewport = { themeColor: '#4a0a12' };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const { settings } = await getSiteData();
   const org = {
     '@context': 'https://schema.org', '@type': 'Organization', name: 'Miss IndiaNZ', url: SITE_URL, foundingDate: '2002',
-    logo: `${SITE_URL}/icon.svg`, email: settings.contactEmail,
+    logo: `${SITE_URL}/images/brand/missindianz-logo.png`, email: settings.contactEmail,
     parentOrganization: { '@type': 'Organization', name: 'Rhythm House Events & Films', url: 'https://www.rhythmhouse.co.nz' },
     sameAs: [`https://www.instagram.com/${settings.instagramHandle}/`, 'https://www.facebook.com/MissIndiaNZ/', 'https://vimeo.com/rhythmhouse'],
   };
   return (
-    <html lang="en-NZ" className={`${bodoni.variable} ${jost.variable}`}>
+    <html lang="en-NZ" className={`${playfair.variable} ${inter.variable}`}>
       <body>
         {children}
         <Analytics />

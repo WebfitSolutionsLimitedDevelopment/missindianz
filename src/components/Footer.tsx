@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { mainNav, secondaryNav } from '@/lib/nav';
 import type { Settings } from '@/lib/types';
 import { Socials } from './Socials';
@@ -11,7 +12,7 @@ export default function Footer({ settings }: { settings: Settings }) {
         <div className="footer-grid">
           <div>
             <Link href="/" className="brand" aria-label="Miss IndiaNZ home">
-              <span className="brand-name">Miss India<b>NZ</b></span>
+              <Image src="/images/brand/missindianz-logo.png" alt="Miss IndiaNZ" width={928} height={504} sizes="170px" />
             </Link>
             <p style={{ marginTop: 22, maxWidth: '36ch' }}>
               New Zealand&apos;s national platform for young Kiwi-Indian women: confidence, culture and leadership on one stage since 2002.

@@ -37,8 +37,8 @@ export default async function Year({ params }: P) {
   const hasGallery = data.gallery.some((g) => g.year === String(year));
   return (
     <>
-      <PageHero short eyebrow={[e?.edition, e?.venue].filter(Boolean).join(' · ') || 'Hall of Fame'} title={e?.title ?? `Miss IndiaNZ ${year}`} lead={e?.date_text ?? undefined} />
-      <nav style={{ borderBottom: '1px solid var(--line)', padding: '18px 0 0' }} aria-label="Years">
+      <PageHero image={e?.cover_image ?? crown?.photo ?? '/images/site/celebration-2024.webp'} eyebrow={[e?.edition, e?.venue].filter(Boolean).join(' · ') || 'Hall of Fame'} title={e?.title ?? `Miss IndiaNZ ${year}`} lead={e?.date_text ?? undefined} />
+      <nav className="paper" style={{ padding: '18px 0 0' }} aria-label="Years">
         <div className="wrap tabs" style={{ marginBottom: 18 }}>
           <Link href="/hall-of-fame">All years</Link>
           {years.map((y) => <Link key={y} href={`/hall-of-fame/${y}`} aria-current={y === year ? 'page' : undefined}>{y}</Link>)}
