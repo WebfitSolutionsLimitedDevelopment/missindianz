@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
 
 /** Click-to-play Vimeo embed (keeps pages fast: no player JS until the visitor asks). */
@@ -26,6 +26,16 @@ export function VimeoPlayer({ id, poster, label }: { id: string; poster: string;
 /** Muted, looping background video for the hero. Fades in once Vimeo has loaded. */
 export function VimeoBackground({ id }: { id: string }) {
   const [ready, setReady] = useState(false);
+  // Phones get the still photo only: saves data, and the showreel has frames that don't suit small screens.
+  const [wide, setWide] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 900px) and (prefers-reduced-motion: no-preference)');
+    const update = () => setWide(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
+  if (!wide) return null;
   return (
     <iframe
       className={`hero-video${ready ? ' ready' : ''}`}

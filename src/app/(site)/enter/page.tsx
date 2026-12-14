@@ -22,7 +22,7 @@ export default async function Enter() {
       <PageHero short image="/images/site/runway-wide.webp" eyebrow={settings.announcement.eyebrow} title={<>Enter Miss IndiaNZ <em className="gold">{settings.season}</em></>} lead="Open to women of Indian origin living in New Zealand, aged 18 and over. Registering is free." />
       <section className="section">
         <div className="wrap split wide-right" style={{ alignItems: 'start' }}>
-          <aside className="reveal" style={{ position: 'sticky', top: 110 }}>
+          <aside className="reveal enter-aside">
             <div className="eyebrow">Before you start</div>
             <h3>You will need</h3>
             <ul className="checklist">

@@ -114,7 +114,7 @@ export default async function Home() {
         <div className="wrap">
           <div className="split wide-left" style={{ alignItems: 'end', marginBottom: 56 }}>
             <SectionHead eyebrow="The pathway" title={<>From Aotearoa to the <em className="gold">South Pacific</em></>} lead="Miss IndiaNZ is the national stage through which selected New Zealand contestants progress to Miss India South Pacific, bringing together representatives from Australia, Fiji and New Zealand." />
-            <div className="reveal" style={{ maxWidth: 320, justifySelf: 'end', width: '100%' }}>
+            <div className="reveal misp-logo">
               <Img src="/images/site/misp-logo.webp" alt="Miss India South Pacific logo" sizes="320px" />
             </div>
           </div>
